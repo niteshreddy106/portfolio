@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3932 >>
+stream
+BT /F2 15 Tf 180 760 Td (P. NITESH MANJUNADH REDDY) Tj ET
+BT /F1 9.5 Tf 195 744 Td (COMPUTER SCIENCE ENGINEERING STUDENT) Tj ET
+BT /F1 9 Tf 110 730 Td (Guntur, Andhra Pradesh, India | +91 8247024943 | niteshreddy106@gmail.com) Tj ET
+BT /F1 8.5 Tf 58 718 Td (LinkedIn: linkedin.com/in/nitesh-manjunadh-reddy-pinnapareddy-a09727325 | GitHub: github.com/niteshreddy106) Tj ET
+BT /F2 10.5 Tf 50 698 Td (PROFESSIONAL SUMMARY) Tj ET
+0.8 w 50 693 m 562 693 l S
+BT /F1 9.5 Tf 50 680 Td (Computer Science Engineering student at SRM University-AP with hands-on experience in Python, C++, Java and) Tj ET
+BT /F1 9.5 Tf 50 668 Td (MySQL, applied across computer vision, deep learning and database-driven projects. Currently researching Vision) Tj ET
+BT /F1 9.5 Tf 50 656 Td (Transformers under faculty guidance and a participant in the Smart India Hackathon. Seeking a software engineering) Tj ET
+BT /F1 9.5 Tf 50 644 Td (internship to build reliable, real-world solutions and grow within a collaborative engineering team.) Tj ET
+BT /F2 10.5 Tf 50 626 Td (EDUCATION) Tj ET
+0.8 w 50 621 m 562 621 l S
+BT /F2 9.5 Tf 50 608 Td (B.Tech - Computer Science and Engineering                                                 2024 - 2028) Tj ET
+BT /F1 9.5 Tf 50 596 Td (SRM University-AP                                                                         CGPA: 7.79 / 10) Tj ET
+BT /F2 10.5 Tf 50 578 Td (TECHNICAL SKILLS) Tj ET
+0.8 w 50 573 m 562 573 l S
+BT /F1 9.5 Tf 50 560 Td (Programming: C, C++, Java, Python) Tj ET
+BT /F1 9.5 Tf 50 548 Td (Concepts: Machine Learning, Computer Vision, Deep Learning, DBMS) Tj ET
+BT /F1 9.5 Tf 50 536 Td (Database: MySQL 8.0, MySQL Workbench) Tj ET
+BT /F2 10.5 Tf 50 518 Td (PROJECTS) Tj ET
+0.8 w 50 513 m 562 513 l S
+BT /F2 9.5 Tf 50 500 Td (Student Attendance Management System) Tj ET
+BT /F1 9 Tf 60 488 Td (- Developed a face-recognition-based attendance system using Python and OpenCV.) Tj ET
+BT /F1 9 Tf 60 477 Td (- Implemented student registration, attendance tracking and CSV/Excel export.) Tj ET
+BT /F1 9 Tf 60 466 Td (- Created a graphical interface for managing attendance records.) Tj ET
+BT /F2 9.5 Tf 50 453 Td (Vision Transformer for Image Classification | Research under faculty, SRM University-AP) Tj ET
+BT /F1 9 Tf 60 441 Td (- Developed an image classification model using the CIFAR-10 dataset.) Tj ET
+BT /F1 9 Tf 60 430 Td (- Implemented image preprocessing, patch embedding and multi-head attention.) Tj ET
+BT /F1 9 Tf 60 419 Td (- Used Python and TensorFlow/Keras.) Tj ET
+BT /F2 9.5 Tf 50 406 Td (Spatial Database for Disaster Management System) Tj ET
+BT /F1 9 Tf 60 394 Td (- Designed a database using MySQL 8.0 and MySQL Workbench for disaster and location management.) Tj ET
+BT /F1 9 Tf 60 383 Td (- Used geographical coordinates \(latitude and longitude\) to represent disaster locations.) Tj ET
+BT /F1 9 Tf 60 372 Td (- Implemented SQL queries for rescue team allocation and affected-area tracking.) Tj ET
+BT /F2 9.5 Tf 50 359 Td (InspectAugment AI) Tj ET
+BT /F1 9 Tf 60 347 Td (- Built an AI-based synthetic defect image generation tool for industrial inspection.) Tj ET
+BT /F1 9 Tf 60 336 Td (- Generated defect categories such as crack, corrosion, dent and scratch.) Tj ET
+BT /F1 9 Tf 60 325 Td (- Applied image augmentation to expand inspection datasets.) Tj ET
+BT /F2 10.5 Tf 50 307 Td (CERTIFICATIONS) Tj ET
+0.8 w 50 302 m 562 302 l S
+BT /F1 9 Tf 60 289 Td (- MongoDB Node.js Developer Certification) Tj ET
+BT /F1 9 Tf 60 278 Td (- Google - Introduction to Generative AI) Tj ET
+BT /F1 9 Tf 60 267 Td (- SkillUp - Business Analytics) Tj ET
+BT /F2 10.5 Tf 50 249 Td (ACHIEVEMENTS) Tj ET
+0.8 w 50 244 m 562 244 l S
+BT /F1 9 Tf 60 231 Td (- Participant, Smart India Hackathon \(SIH\)) Tj ET
+BT /F2 10.5 Tf 50 213 Td (AREAS OF INTEREST) Tj ET
+0.8 w 50 208 m 562 208 l S
+BT /F1 9.5 Tf 50 195 Td (Software Development | Artificial Intelligence | Machine Learning | Cloud Computing) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000004235 00000 n 
+0000004305 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4380
+%%EOF
