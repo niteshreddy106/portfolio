@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F5EFE8;
+    color: #061428;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', Inter, system-ui, sans-serif;
+    background-color: #F5EFE8;
+    color: #061428;
+    overflow-x: hidden;
+  }
+}
+
+.bg-paper-grid {
+  background-color: #F5EFE8;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F5EFE8;
+}
+::-webkit-scrollbar-thumb {
+  background: #CFC7BC;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #54675B;
+}
