@@ -40,7 +40,7 @@ export const PROFILE = {
   phone: '+91 8247024943',
   linkedin: 'https://linkedin.com/in/nitesh-manjunadh-reddy-pinnapareddy-a09727325',
   github: 'https://github.com/niteshreddy106',
-  resumeUrl: '/P_Nitesh_Manjunadh_Reddy_Resume.pdf',
+  resumeUrl: `${import.meta.env.BASE_URL}P_Nitesh_Manjunadh_Reddy_Resume.pdf`,
   resumeFilename: 'P_Nitesh_Manjunadh_Reddy_Resume.pdf',
   exploring: 'Vision Transformers · Computer Vision · DBMS',
   universityShort: 'SRM-AP',
